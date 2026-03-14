@@ -41,4 +41,4 @@ export const UserSchema = SchemaFactory.createForClass(User);
 // Add indexes for leaderboard performance
 UserSchema.index({ xp: -1, battleWins: -1, winStreak: -1 });
 UserSchema.index({ lastActiveDate: -1 });
-UserSchema.index({ email: 1 }, { unique: true });
+// Email index is already created by unique: true in @Prop decorator
