@@ -34,12 +34,12 @@ export class AuthController {
         id: user._id,
         name: user.name,
         email: user.email,
-        xp: user.xp,
-        level: user.level,
-        battleWins: user.battleWins,
-        battleLosses: user.battleLosses,
-        winStreak: user.winStreak,
-        streakCount: user.streakCount,
+        xp: user.xp || 0,
+        level: user.level || 1,
+        battleWins: user.battleWins || 0,
+        battleLosses: user.battleLosses || 0,
+        winStreak: user.winStreak || 0,
+        streakCount: user.streakCount || 0,
       },
     };
   }
